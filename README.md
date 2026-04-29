@@ -14,7 +14,7 @@ Si vous souhaitez tester ce projet sur votre machine (Linux/Ubuntu) :
 
 1. **Cloner le projet**
    ```bash
-   git clone [https://github.com/](https://github.com/)[TON_PSEUDO]/TP-INF-232-Analyse-des-pargnes-des-tudiants.git
+   git clone [https://github.com/](https://github.com/)[mnbasma]/TP-INF-232-Analyse-des-pargnes-des-tudiants.git
    cd TP-INF-232-Analyse-des-pargnes-des-tudiants
    
 2. **installer les dépendances**
